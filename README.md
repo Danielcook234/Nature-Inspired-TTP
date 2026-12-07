@@ -1,4 +1,6 @@
-Please run using python __init__.py <instance>.ttp --time 600
+Please run using python __init__.py instance.ttp --time 600
+
+
 Can change the time if you want just had it in for the competition requirements
 Some instances do not work for some reason because of the file reading:
 Traceback (most recent call last):
