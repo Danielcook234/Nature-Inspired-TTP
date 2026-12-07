@@ -1,4 +1,4 @@
-Please run using python _ _init_ _.py instance.ttp --time 600
+Please run using python _ _ init _ _.py instance.ttp --time 600
 
 
 Can change the time if you want just had it in for the competition requirements
